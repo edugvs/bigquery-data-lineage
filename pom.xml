@@ -28,7 +28,7 @@
     <beam.version>2.41.0</beam.version>
     <cloud-libraries-bom.version>25.1.0</cloud-libraries-bom.version>
     <flogger.version>0.7.4</flogger.version>
-    <guava.version>31.1-jre</guava.version>
+    <guava.version>32.0.0-jre</guava.version>
     <jsonassert.version>1.5.1</jsonassert.version>
     <junit.version>4.13.2</junit.version>
     <maven-compiler-plugin.version>3.8.1</maven-compiler-plugin.version>
@@ -37,7 +37,7 @@
     <maven-shade-plugin.version>3.2.4</maven-shade-plugin.version>
     <maven-surefire-plugin.version>2.22.2</maven-surefire-plugin.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <protobuf.version>3.21.6</protobuf.version>
+    <protobuf.version>3.25.5</protobuf.version>
     <slf4j.version>2.0.1</slf4j.version>
     <sonar.projectKey>GoogleCloudPlatform_bigquery-data-lineage</sonar.projectKey>
     <sonar.organization>googlecloudplatform</sonar.organization>
@@ -106,14 +106,14 @@
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-text</artifactId>
-      <version>1.9</version>
+      <version>1.10.0</version>
     </dependency>
 
     <!-- JsonPath for parsing Json -->
     <dependency>
       <groupId>com.jayway.jsonpath</groupId>
       <artifactId>json-path</artifactId>
-      <version>2.7.0</version>
+      <version>2.9.0</version>
     </dependency>
 
     <!-- ZetaSQL SQL Parsing Library -->
